@@ -1,4 +1,4 @@
-# Bare-metal-thermometer-with-a-serial-shell
+# Bare metal thermometer
 
 
 Bare metal C project directly on the arduino uno chip - ATmega328P
